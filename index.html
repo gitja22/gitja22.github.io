@@ -44,7 +44,8 @@
     radial-gradient(500px 260px at 10% 90%,rgba(245,181,68,.08),transparent 70%);pointer-events:none}
   .tag{font-family:var(--mono);font-size:13px;color:var(--acc);letter-spacing:.08em;text-transform:uppercase}
   h1{font-size:clamp(40px,6vw,72px);line-height:1.04;letter-spacing:-.025em;margin:18px 0 22px;font-weight:750}
-  h1 span{color:var(--mute);font-weight:500}
+  h1 span{display:block;color:var(--mute);font-weight:500;font-size:.58em;letter-spacing:-.015em;margin-top:10px;white-space:nowrap}
+  @media (max-width:900px){h1 span{white-space:normal}}
   .lede{max-width:680px;font-size:20px;color:var(--mute)}
   .lede strong{color:var(--ink);font-weight:600}
   .ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
@@ -105,7 +106,7 @@
   .job ul{list-style:none;margin-top:10px}
   .job li{position:relative;padding:4px 0 4px 20px;color:var(--mute);font-size:16px}
   .job li:before{content:"";position:absolute;left:0;top:15px;width:8px;height:2px;background:var(--acc)}
-  .stack-list{display:grid;gap:0;margin-top:40px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .stack-list{display:grid;gap:0;margin-top:20px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
   .stack-list div{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:14px 20px;border-bottom:1px solid var(--line)}
   .stack-list div:last-child{border-bottom:0}
   .stack-list b{font-size:14px;color:var(--acc2)}
@@ -114,7 +115,8 @@
   .sk h4{font-size:14px;margin-bottom:10px;color:var(--acc2);font-family:var(--mono);font-weight:500;letter-spacing:.04em}
   .sk p{font-size:15px;color:var(--mute)}
 
-  .edu{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+  .sub-h{font-size:22px;letter-spacing:-.01em;margin-top:56px;font-weight:650}
   .ed{border-left:2px solid var(--acc);padding:4px 0 4px 18px}
   .ed b{display:block}.ed span{color:var(--mute);font-size:15px}
 
@@ -149,7 +151,7 @@
 
 <header class="hero" id="top"><div class="wrap">
   <div class="tag">AI Engineer · Data Scientist · Spain</div>
-  <h1>Jose Ángel Gallego García<br><span class="en">I build AI that works in the real world.</span><span class="es">Construyo IA que funciona en el mundo real.</span></h1>
+  <h1>Jose Ángel Gallego García<span class="en">I build AI that works in the real world.</span><span class="es">Construyo IA que funciona en el mundo real.</span></h1>
   <p class="lede en">AI engineer working across <strong>generative AI &amp; LLMs</strong>, <strong>computer vision</strong> and <strong>data</strong>. I take models from the notebook to production: training and evaluation, APIs, cloud pipelines and the applications people actually use.</p>
   <p class="lede es">Ingeniero de IA especializado en <strong>IA generativa y LLMs</strong>, <strong>visión artificial</strong> y <strong>datos</strong>. Llevo los modelos del notebook a producción: entrenamiento y evaluación, APIs, pipelines en la nube y las aplicaciones que la gente usa de verdad.</p>
   <div class="ctas">
@@ -323,6 +325,7 @@
     </div>
   </div>
 
+  <h3 class="sub-h"><span class="en">Tech stack</span><span class="es">Tecnologías</span></h3>
   <div class="stack-list">
     <div><b>Languages</b><span>Python · SQL · PHP</span></div>
     <div><b>ML &amp; AI</b><span>PyTorch · TensorFlow · YOLO · LangChain · OpenAI · Gemini · Vertex AI · Azure AI Foundry</span></div>
@@ -330,6 +333,7 @@
     <div><b>Cloud &amp; tools</b><span>GCP · Azure · Serverless · REST APIs · FastAPI · Git · Cursor · GitHub Copilot</span></div>
   </div>
 
+  <h3 class="sub-h"><span class="en">Education</span><span class="es">Formación</span></h3>
   <div class="edu">
     <div class="ed"><b><span class="en">MSc in Artificial Intelligence (Deep Learning)</span><span class="es">Máster en Inteligencia Artificial (Deep Learning)</span></b><span>IMF Business School · UCAV · 2025–2026</span></div>
     <div class="ed"><b><span class="en">BSc in Computer Engineering (Software Engineering)</span><span class="es">Grado en Ingeniería Informática (Ingeniería del Software)</span></b><span>UCAM, Universidad Católica de Murcia · 2019–2025</span></div>
