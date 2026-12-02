@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jose Ángel Gallego · AI Engineer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23f5b544' text-anchor='middle'%3EJG%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gitja22.github.io/">
+<meta property="og:title" content="Jose Ángel Gallego · AI Engineer">
+<meta property="og:description" content="AI Engineer: generative AI and LLMs, computer vision and data. From idea to production.">
+<meta property="og:image" content="https://gitja22.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gitja22.github.io/">
+<meta name="description" content="Jose Ángel Gallego García, AI Engineer: generative AI and LLMs, computer vision and data.">
+<style>
+  :root{
+    --bg:#0b0f17; --bg2:#111725; --line:#1f2838; --ink:#e9edf3; --mute:#97a3b6; --dim:#6b778a;
+    --acc:#f5b544; --acc2:#5fb7ff; --ok:#56d39b;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  body.es .en, body:not(.es) .es{display:none !important}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,15,23,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-family:var(--mono);font-size:14px;letter-spacing:.04em;text-decoration:none}
+  .logo b{color:var(--acc)}
+  .links{display:flex;gap:26px;align-items:center;font-size:14px;color:var(--mute)}
+  .links a{text-decoration:none}.links a:hover{color:var(--ink)}
+  .lang{font-family:var(--mono);font-size:12px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:none;color:var(--ink);cursor:pointer}
+  .lang:hover{border-color:var(--acc)}
+
+  /* hero */
+  header.hero{padding:110px 0 90px;position:relative;overflow:hidden}
+  header.hero:before{content:"";position:absolute;inset:0;background:
+    radial-gradient(600px 300px at 85% 10%,rgba(95,183,255,.10),transparent 70%),
+    radial-gradient(500px 260px at 10% 90%,rgba(245,181,68,.08),transparent 70%);pointer-events:none}
+  .tag{font-family:var(--mono);font-size:13px;color:var(--acc);letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(40px,6vw,72px);line-height:1.04;letter-spacing:-.025em;margin:18px 0 22px;font-weight:750}
+  h1 span{color:var(--mute);font-weight:500}
+  .lede{max-width:680px;font-size:20px;color:var(--mute)}
+  .lede strong{color:var(--ink);font-weight:600}
+  .ctas{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+  .btn.primary{background:var(--acc);color:#1a1205;border-color:var(--acc)}
+  .btn:hover{transform:translateY(-1px)}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:70px}
+  .fact{background:var(--bg);padding:20px 22px}
+  .fact b{display:block;font-size:26px;letter-spacing:-.02em}
+  .fact span{font-size:13px;color:var(--dim)}
+
+  section{padding:90px 0;border-top:1px solid var(--line)}
+  h2{font-size:34px;letter-spacing:-.02em;margin:10px 0 14px}
+  .sub{color:var(--mute);max-width:640px}
+
+  /* project */
+  .proj{margin-top:56px;display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:start}
+  .proj + .proj{margin-top:110px}
+  .proj.rev{grid-template-columns:1fr 1.05fr}
+  .proj.rev .media{order:2}
+  .kicker{font-family:var(--mono);font-size:12px;color:var(--acc2);letter-spacing:.08em;text-transform:uppercase}
+  .proj h3{font-size:28px;line-height:1.2;letter-spacing:-.015em;margin:10px 0 14px}
+  .proj p{color:var(--mute);margin-bottom:14px}
+  .proj ul{list-style:none;margin:18px 0}
+  .proj li{padding:7px 0 7px 22px;position:relative;color:var(--ink);font-size:16px}
+  .proj li:before{content:"";position:absolute;left:0;top:16px;width:9px;height:2px;background:var(--acc)}
+  .media{display:grid;gap:14px;position:sticky;top:86px}
+  .shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2)}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{font-size:13px;color:var(--dim);padding:10px 14px;border-top:1px solid var(--line)}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+  .metric{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--bg2)}
+  .metric b{font-family:var(--mono);font-size:22px;color:var(--ok);display:block}
+  .metric span{font-size:12.5px;color:var(--dim);line-height:1.35;display:block;margin-top:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chip{font-family:var(--mono);font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+  .note{font-size:13px;color:var(--dim);margin-top:14px}
+
+  /* architecture */
+  .arch{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg2);font-size:13px}
+  .arch .row{border:1px solid #2a3850;border-radius:8px;padding:10px;text-align:center;color:var(--ink)}
+  .arch .row small{display:block;color:var(--dim);font-size:12px}
+  .arch .down{text-align:center;color:var(--dim);line-height:1;padding:4px 0}
+  .arch .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .arch .mods div{border:1px dashed #2a3850;border-radius:8px;padding:8px;text-align:center;color:var(--mute);font-size:12px}
+
+  /* experience */
+  .xp{margin-top:44px;display:grid;gap:0}
+  .job{display:grid;grid-template-columns:240px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--line)}
+  .job:last-child{border-bottom:0}
+  .job .co{font-weight:650}
+  .job .role{font-family:var(--mono);font-size:13px;color:var(--acc)}
+  .job p{color:var(--mute)}
+
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .job .when{font-size:13px;color:var(--dim);margin-top:4px}
+  .job ul{list-style:none;margin-top:10px}
+  .job li{position:relative;padding:4px 0 4px 20px;color:var(--mute);font-size:16px}
+  .job li:before{content:"";position:absolute;left:0;top:15px;width:8px;height:2px;background:var(--acc)}
+  .stack-list{display:grid;gap:0;margin-top:40px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .stack-list div{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:14px 20px;border-bottom:1px solid var(--line)}
+  .stack-list div:last-child{border-bottom:0}
+  .stack-list b{font-size:14px;color:var(--acc2)}
+  .stack-list span{color:var(--mute);font-size:15px}
+  .sk{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg2)}
+  .sk h4{font-size:14px;margin-bottom:10px;color:var(--acc2);font-family:var(--mono);font-weight:500;letter-spacing:.04em}
+  .sk p{font-size:15px;color:var(--mute)}
+
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+  .ed{border-left:2px solid var(--acc);padding:4px 0 4px 18px}
+  .ed b{display:block}.ed span{color:var(--mute);font-size:15px}
+
+  .contact{text-align:center}
+  .contact h2{font-size:clamp(30px,4vw,46px)}
+  .contact .sub{margin:0 auto}
+  .contact .ctas{justify-content:center}
+  footer{padding:30px 0;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+
+  @media (max-width:900px){
+    .media{position:static}
+    .proj,.proj.rev{grid-template-columns:1fr}.proj.rev .media{order:0}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .skills{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:8px}.stack-list div{grid-template-columns:1fr;gap:4px}
+    .links a.hide-sm{display:none}
+  }
+  @media (max-width:560px){.skills,.duo,.metrics{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}body{font-size:16px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">jose<b>.</b>gallego</a>
+  <div class="links">
+    <a class="hide-sm" href="#work"><span class="en">Work</span><span class="es">Proyectos</span></a>
+    <a class="hide-sm" href="#experience"><span class="en">Experience</span><span class="es">Experiencia</span></a>
+    <a class="hide-sm" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+    <button class="lang" id="lang" aria-label="Change language">ES</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="tag">AI Engineer · Data Scientist · Spain</div>
+  <h1>Jose Ángel Gallego<br><span class="en">I build AI that works in the real world.</span><span class="es">Construyo IA que funciona en el mundo real.</span></h1>
+  <p class="lede en">AI engineer working across <strong>generative AI &amp; LLMs</strong>, <strong>computer vision</strong> and <strong>data</strong>. I take models from the notebook to production: training and evaluation, APIs, cloud pipelines and the applications people actually use.</p>
+  <p class="lede es">Ingeniero de IA especializado en <strong>IA generativa y LLMs</strong>, <strong>visión artificial</strong> y <strong>datos</strong>. Llevo los modelos del notebook a producción: entrenamiento y evaluación, APIs, pipelines en la nube y las aplicaciones que la gente usa de verdad.</p>
+  <div class="ctas">
+    <a class="btn primary" href="#work"><span class="en">See projects</span><span class="es">Ver proyectos</span> →</a>
+    <a class="btn" href="https://www.linkedin.com/in/jose-%C3%A1ngel-gallego-garc%C3%ADa-9707221ab" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="#contact"><span class="en">Contact</span><span class="es">Contacto</span></a>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>3+</b><span class="en">years building AI &amp; software</span><span class="es">años construyendo IA y software</span></div>
+    <div class="fact"><b>End-to-end</b><span class="en">from idea to production</span><span class="es">de la idea a producción</span></div>
+    <div class="fact"><b>GenAI · CV</b><span class="en">LLMs and computer vision</span><span class="es">LLMs y visión artificial</span></div>
+    <div class="fact"><b>Cloud</b><span class="en">GCP · Azure · data pipelines</span><span class="es">GCP · Azure · pipelines de datos</span></div>
+  </div>
+</div></header>
+
+<section id="skills-overview"><div class="wrap">
+  <div class="tag"><span class="en">What I do</span><span class="es">Qué hago</span></div>
+  <h2><span class="en">Four areas, one goal: AI that ships</span><span class="es">Cuatro áreas, un objetivo: IA que llega a producción</span></h2>
+  <div class="skills">
+    <div class="sk"><h4><span class="en">GENERATIVE AI &amp; LLMs</span><span class="es">IA GENERATIVA Y LLMs</span></h4>
+      <p class="en">Chatbots and assistants with Gemini and OpenAI, prompt engineering and evaluation, semantic search with embeddings, LangChain, LLM-powered document generation.</p>
+      <p class="es">Chatbots y asistentes con Gemini y OpenAI, diseño y evaluación de prompts, búsqueda semántica con embeddings, LangChain y generación de documentos con LLMs.</p></div>
+    <div class="sk"><h4><span class="en">COMPUTER VISION</span><span class="es">VISIÓN ARTIFICIAL</span></h4>
+      <p class="en">Object detection with YOLO, multi-object tracking, image classification, transfer learning, real-time video analysis with OpenCV.</p>
+      <p class="es">Detección de objetos con YOLO, seguimiento multiobjeto, clasificación de imágenes, transfer learning y análisis de vídeo en tiempo real con OpenCV.</p></div>
+    <div class="sk"><h4><span class="en">DOCUMENT AI</span><span class="es">IA DOCUMENTAL</span></h4>
+      <p class="en">OCR and intelligent document processing: classification and structured extraction to JSON with LLMs and Google Document AI.</p>
+      <p class="es">OCR y procesamiento inteligente de documentos: clasificación y extracción estructurada a JSON con LLMs y Google Document AI.</p></div>
+    <div class="sk"><h4><span class="en">DATA &amp; CLOUD</span><span class="es">DATOS Y CLOUD</span></h4>
+      <p class="en">ETL pipelines, BigQuery, Spark and Cloudera, KPI analytics, serverless processing on GCP (Vertex AI) and Azure AI Foundry.</p>
+      <p class="es">Pipelines ETL, BigQuery, Spark y Cloudera, analítica de KPIs y procesamiento serverless en GCP (Vertex AI) y Azure AI Foundry.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="tag"><span class="en">Selected work</span><span class="es">Proyectos destacados</span></div>
+  <h2><span class="en">End-to-end projects, from data to product</span><span class="es">Proyectos de principio a fin, de los datos al producto</span></h2>
+  <p class="sub en">Each project covers the full cycle: problem framing, data, training, evaluation and a working application.</p>
+  <p class="sub es">Cada proyecto cubre el ciclo completo: planteamiento del problema, datos, entrenamiento, evaluación y una aplicación funcionando.</p>
+
+  <!-- TFM -->
+  <article class="proj">
+    <div class="media">
+      <figure class="shot"><img src="assets/tfm-live.jpg" alt="Live tracking of cattle from drone footage">
+        <figcaption class="en">Live view: every animal detected and tracked with a persistent ID.</figcaption>
+        <figcaption class="es">Vista en directo: cada animal detectado y seguido con un identificador propio.</figcaption></figure>
+      <div class="duo">
+        <figure class="shot"><img src="assets/tfm-zones.jpg" alt="Virtual grazing zones with per-zone counts">
+          <figcaption class="en">Editable virtual zones with per-zone counts.</figcaption>
+          <figcaption class="es">Zonas virtuales editables con recuento por zona.</figcaption></figure>
+        <figure class="shot"><img src="assets/tfm-dashboard.jpg" alt="Aggregated monitoring dashboard">
+          <figcaption class="en">Dashboard with aggregated alerts and risks.</figcaption>
+          <figcaption class="es">Panel con alertas y riesgos agregados.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <div class="kicker"><span class="en">Master's thesis · 2026</span><span class="es">Trabajo Fin de Máster · 2026</span></div>
+      <h3 class="en">Livestock &amp; environment monitoring with computer vision</h3>
+      <h3 class="es">Vigilancia ganadera y del entorno con visión artificial</h3>
+      <p class="en">GPS virtual-fencing collars know that an animal crossed a boundary, but not why. This system adds the missing visual layer from fixed or drone cameras: it tracks each animal, checks it stays inside the grazing area, flags prolonged immobility and watches for fire and predators.</p>
+      <p class="es">Los collares GPS de vallado virtual saben que un animal ha cruzado un límite, pero no por qué. Este sistema añade la capa visual que falta, desde cámara fija o dron: sigue a cada animal, comprueba que permanece en la zona de pasto, avisa de inmovilidad prolongada y vigila incendios y depredadores.</p>
+      <ul class="en">
+        <li>YOLO26 fine-tuned on a custom set of 5,143 drone images (ICAERUS + WAID).</li>
+        <li>BoT-SORT tracking, chosen after an empirical comparison with ByteTrack on moving-drone video.</li>
+        <li>Two ResNet-18 classifiers: fire risk and invasive fauna, plus NASA FIRMS satellite fire data on a map.</li>
+        <li>FastAPI + WebSocket streaming, SQLite persistence, live view and dashboard.</li>
+      </ul>
+      <ul class="es">
+        <li>YOLO26 ajustado sobre un conjunto propio de 5.143 imágenes de dron (ICAERUS + WAID).</li>
+        <li>Seguimiento BoT-SORT, elegido tras compararlo empíricamente con ByteTrack sobre vídeo de dron en movimiento.</li>
+        <li>Dos clasificadores ResNet-18 (riesgo de incendio y fauna invasora) y focos de incendio por satélite de NASA FIRMS en mapa.</li>
+        <li>FastAPI con streaming por WebSocket, persistencia en SQLite, vista en directo y panel de control.</li>
+      </ul>
+      <div class="arch" aria-label="Architecture">
+        <div class="row">Frontend<small>Jinja2 · JS · Chart.js · Leaflet</small></div>
+        <div class="down">↓</div>
+        <div class="row">API · FastAPI<small>REST + WebSocket</small></div>
+        <div class="down">↓</div>
+        <div class="mods"><div>detection + tracking</div><div>zones · immobility</div><div>live sessions</div><div>fire classifier</div><div>fauna classifier</div><div>NASA FIRMS</div></div>
+        <div class="down">↓</div>
+        <div class="row">SQLite · SQLAlchemy<small>videos · sessions · alerts · zones</small></div>
+      </div>
+      <div class="chips"><span class="chip">PyTorch</span><span class="chip">Ultralytics YOLO</span><span class="chip">BoT-SORT</span><span class="chip">ResNet-18</span><span class="chip">FastAPI</span><span class="chip">WebSocket</span><span class="chip">SQLite</span><span class="chip">pytest</span></div>
+    </div>
+  </article>
+
+  <!-- TFG -->
+  <article class="proj rev">
+    <div class="media">
+      <figure class="shot"><img src="assets/tfg-detection.jpg" alt="Vehicle detection on an aerial view of a road intersection">
+        <figcaption class="en">The trained model detecting vehicles at a real intersection.</figcaption>
+        <figcaption class="es">El modelo entrenado detectando vehículos en un cruce real.</figcaption></figure>
+      <figure class="shot"><img src="assets/tfg-sumo.jpg" alt="SUMO traffic simulation of the intersection">
+        <figcaption class="en">SUMO simulation where traffic-light timings are adjusted in real time.</figcaption>
+        <figcaption class="es">Simulación en SUMO donde los tiempos de semáforo se ajustan en tiempo real.</figcaption></figure>
+    </div>
+    <div>
+      <div class="kicker"><span class="en">Bachelor's thesis · 2024</span><span class="es">Trabajo Fin de Grado · 2024</span></div>
+      <h3 class="en">AI-driven traffic optimisation at road intersections</h3>
+      <h3 class="es">Optimización del tráfico en cruces con inteligencia artificial</h3>
+      <p class="en">Fixed traffic-light cycles ignore how many cars are actually waiting. This project detects and counts vehicles in real time from camera video and feeds those counts to a traffic simulator that adapts light timings on the fly, reducing waiting times compared with a fixed cycle.</p>
+      <p class="es">Los semáforos de ciclo fijo ignoran cuántos coches esperan de verdad. Este proyecto detecta y cuenta vehículos en tiempo real desde vídeo de cámara y envía esos recuentos a un simulador de tráfico que adapta los tiempos de los semáforos al momento, reduciendo las esperas frente a un ciclo fijo.</p>
+      <ul class="en">
+        <li>YOLOv8 detector trained on a manually labelled traffic dataset, on a local GPU (100 epochs).</li>
+        <li>Region counting: vehicles counted per lane area in live video.</li>
+        <li>Counts sent to SUMO through TraCI to adjust traffic-light phases dynamically.</li>
+        <li>Developed with Scrum; supervised by Dr. Francisco Arcas Túnez (UCAM).</li>
+      </ul>
+      <ul class="es">
+        <li>Detector YOLOv8 entrenado con un dataset de tráfico etiquetado a mano, en GPU local (100 épocas).</li>
+        <li>Conteo por regiones: vehículos contados por zona de carril en vídeo en directo.</li>
+        <li>Recuentos enviados a SUMO mediante TraCI para ajustar las fases del semáforo dinámicamente.</li>
+        <li>Desarrollado con Scrum; dirigido por el Dr. Francisco Arcas Túnez (UCAM).</li>
+      </ul>
+      <div class="chips"><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">SUMO</span><span class="chip">TraCI</span><span class="chip">Python</span></div>
+    </div>
+  </article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="tag"><span class="en">Experience</span><span class="es">Experiencia</span></div>
+  <h2><span class="en">Building AI that runs in production</span><span class="es">Construyendo IA que funciona en producción</span></h2>
+  <div class="xp">
+    <div class="job">
+      <div><div class="co">Indra · Minsait</div><div class="role"><span class="en">AI Consultant</span><span class="es">Consultor de IA</span></div><div class="when"><span class="en">Apr 2026 – present</span><span class="es">abr 2026 – actualidad</span></div></div>
+      <div>
+        <p class="en">Design and development of AI and intelligent document processing solutions, from requirements and technical design to development, integration and stakeholder communication.</p>
+        <p class="es">Diseño y desarrollo de soluciones de IA y procesamiento inteligente de documentos, desde el análisis y el diseño técnico hasta el desarrollo, la integración y la comunicación con negocio.</p>
+        <ul class="en">
+          <li>LLM-based classification and extraction of documents, and hierarchical classification of listings.</li>
+          <li>Automated drafting of agreements with semantic search, embeddings and LLMs, with a feedback loop to improve results.</li>
+          <li>OCR + ETL document pipeline that turns incoming files into structured data for a chatbot.</li>
+          <li>API service that reads complex reports with LLMs and Document AI and returns structured JSON.</li>
+          <li>Proofs of concept on new technology stacks, tuned for accuracy, processing time and resource use.</li>
+        </ul>
+        <ul class="es">
+          <li>Clasificación y extracción documental con LLMs, y clasificación jerárquica de anuncios.</li>
+          <li>Generación automatizada de acuerdos con búsqueda semántica, embeddings y LLMs, con retroalimentación para mejorar resultados.</li>
+          <li>Flujo ETL con OCR que convierte los documentos recibidos en información estructurada para un chatbot.</li>
+          <li>Servicio con endpoint que procesa informes complejos con LLMs y Document AI y devuelve un JSON estructurado.</li>
+          <li>Pruebas de concepto en nuevos entornos tecnológicos, optimizando precisión, tiempos y consumo de recursos.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div><div class="co">People of the Cloud</div><div class="role"><span class="en">Backend &amp; AI Integration Developer</span><span class="es">Desarrollador Backend e Integración de IA</span></div><div class="when"><span class="en">Aug 2024 – Apr 2026</span><span class="es">ago 2024 – abr 2026</span></div></div>
+      <div>
+        <ul class="en">
+          <li>Generative AI APIs (OpenAI, Nano Banana) to automate visual content for marketing campaigns.</li>
+          <li>Social media analytics app with automatic KPIs, processed in BigQuery.</li>
+          <li>Billing system with SQL and BigQuery for financial analysis and process automation.</li>
+          <li>Identity Provider for secure authentication and centralised access management.</li>
+        </ul>
+        <ul class="es">
+          <li>APIs de IA generativa (OpenAI, Nano Banana) para automatizar contenido visual de campañas de marketing.</li>
+          <li>Aplicación de análisis de redes sociales con KPIs automáticos procesados en BigQuery.</li>
+          <li>Sistema de facturación con SQL y BigQuery para análisis financiero y automatización de procesos.</li>
+          <li>Identity Provider con autenticación segura y gestión centralizada de accesos.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div><div class="co">People of the Cloud</div><div class="role"><span class="en">AI Developer (internship)</span><span class="es">AI Developer (prácticas)</span></div><div class="when"><span class="en">Nov 2023 – May 2024</span><span class="es">nov 2023 – may 2024</span></div></div>
+      <p class="en">Conversational chatbot built on Gemini through Google Vertex AI and integrated into an ERP to automate customer queries, including prompt design, response evaluation and production integration.</p>
+      <p class="es">Chatbot conversacional basado en Gemini con Google Vertex AI, integrado en un ERP para automatizar consultas de clientes: diseño de prompts, evaluación de respuestas e integración en producción.</p>
+    </div>
+    <div class="job">
+      <div><div class="co">Freeme</div><div class="role"><span class="en">AI Developer (internship)</span><span class="es">AI Developer (prácticas)</span></div><div class="when"><span class="en">Jul 2023 – Nov 2023</span><span class="es">jul 2023 – nov 2023</span></div></div>
+      <p class="en">OCR with Google Document AI to digitise receipts and invoices in an expense app, extracting date, supplier, amount and line items, integrated into an existing ERP.</p>
+      <p class="es">OCR con Google Document AI para digitalizar tickets y facturas en una app de gastos, extrayendo fecha, proveedor, importe y conceptos, integrado en un ERP existente.</p>
+    </div>
+  </div>
+
+  <div class="stack-list">
+    <div><b>Languages</b><span>Python · SQL · PHP</span></div>
+    <div><b>ML &amp; AI</b><span>PyTorch · TensorFlow · YOLO · LangChain · OpenAI · Gemini · Vertex AI · Azure AI Foundry</span></div>
+    <div><b>Data</b><span>Pandas · NumPy · BigQuery · Spark · Cloudera · ETL</span></div>
+    <div><b>Cloud &amp; tools</b><span>GCP · Azure · Serverless · REST APIs · FastAPI · Git · Cursor · GitHub Copilot</span></div>
+  </div>
+
+  <div class="edu">
+    <div class="ed"><b><span class="en">MSc in Artificial Intelligence (Deep Learning)</span><span class="es">Máster en Inteligencia Artificial (Deep Learning)</span></b><span>IMF Business School · UCAV · 2025–2026</span></div>
+    <div class="ed"><b><span class="en">BSc in Computer Engineering (Software Engineering)</span><span class="es">Grado en Ingeniería Informática (Ingeniería del Software)</span></b><span>UCAM, Universidad Católica de Murcia · 2019–2025</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="tag"><span class="en">Contact</span><span class="es">Contacto</span></div>
+  <h2><span class="en">Let's talk about AI</span><span class="es">Hablemos de IA</span></h2>
+  <p class="sub en">Always happy to talk about AI engineering, data and new challenges.</p>
+  <p class="sub es">Siempre abierto a hablar de ingeniería de IA, datos y nuevos retos.</p>
+  <div class="ctas">
+    <a class="btn primary" href="mailto:joseangelgg22@icloud.com"><span class="en">Email me</span><span class="es">Escríbeme</span></a>
+    <a class="btn" href="https://www.linkedin.com/in/jose-%C3%A1ngel-gallego-garc%C3%ADa-9707221ab" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="note">joseangelgg22@icloud.com</p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Jose Ángel Gallego García</div></footer>
+
+<script>
+  (function(){
+    var btn=document.getElementById('lang');
+    function set(es){document.body.classList.toggle('es',es);document.documentElement.lang=es?'es':'en';btn.textContent=es?'EN':'ES';}
+    var start=false;
+    try{start=localStorage.getItem('lang')==='es';}catch(e){}
+    if(!start){try{start=(navigator.language||'').toLowerCase().indexOf('es')===0 && !localStorage.getItem('lang');}catch(e){}}
+    set(start);
+    btn.addEventListener('click',function(){var es=!document.body.classList.contains('es');set(es);try{localStorage.setItem('lang',es?'es':'en');}catch(e){}});
+  })();
+</script>
+</body>
+</html>
