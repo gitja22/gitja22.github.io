@@ -54,11 +54,11 @@
   .btn:hover{transform:translateY(-1px)}
   .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:70px}
   .fact{background:var(--bg);padding:20px 22px}
-  .fact b{display:block;font-size:26px;letter-spacing:-.02em}
+  .fact b{display:block;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.02em;white-space:nowrap}
   .fact span{font-size:13px;color:var(--dim)}
 
   section{padding:90px 0;border-top:1px solid var(--line)}
-  h2{font-size:34px;letter-spacing:-.02em;margin:10px 0 14px}
+  h2{font-size:clamp(26px,4.2vw,34px);line-height:1.15;letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
   .sub{color:var(--mute);max-width:640px}
 
   /* project */
@@ -135,9 +135,41 @@
     .facts{grid-template-columns:repeat(2,1fr)}
     .skills{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}
     .job{grid-template-columns:1fr;gap:8px}.stack-list div{grid-template-columns:1fr;gap:4px}
-    .links a.hide-sm{display:none}
   }
   @media (max-width:560px){.skills,.duo,.metrics{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}body{font-size:16px}}
+  @media (max-width:900px){
+    header.hero{padding:72px 0 64px}
+    section{padding:68px 0}
+    .facts{margin-top:48px}
+    .proj{margin-top:40px;gap:28px}
+    .proj + .proj{margin-top:80px}
+  }
+  @media (max-width:600px){
+    .links a.hide-sm{display:none}
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    header.hero{padding:48px 0 48px}
+    section{padding:52px 0}
+    .lede{font-size:17px}
+    .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+    .ctas .btn{justify-content:center;padding:12px 14px}
+    header.hero .ctas .btn.primary{grid-column:1/-1}
+    .facts{grid-template-columns:1fr 1fr;margin-top:36px}
+    .fact{padding:16px 16px}
+    .fact span{display:block;font-size:12.5px;line-height:1.4;margin-top:4px}
+    .proj h3{font-size:24px}
+    .proj + .proj{margin-top:64px}
+    .metrics{grid-template-columns:1fr 1fr}
+    .arch .mods{grid-template-columns:1fr 1fr}
+    .skills{grid-template-columns:1fr;gap:12px;margin-top:28px}
+    .sk{padding:18px}
+    .xp{margin-top:24px}
+    .job{padding:22px 0}
+    .stack-list div{padding:12px 16px}
+    .sub-h{margin-top:40px;font-size:20px}
+    .mail{font-size:17px}
+    .duo{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -330,16 +362,16 @@
 
   <h3 class="sub-h"><span class="en">Tech stack</span><span class="es">Tecnologías</span></h3>
   <div class="stack-list">
-    <div><b>Languages</b><span>Python · SQL · PHP</span></div>
-    <div><b>ML &amp; AI</b><span>PyTorch · TensorFlow · YOLO · LangChain · OpenAI · Gemini · Vertex AI · Azure AI Foundry</span></div>
-    <div><b>Data</b><span>Pandas · NumPy · BigQuery · Spark · Cloudera · ETL</span></div>
-    <div><b>Cloud &amp; tools</b><span>GCP · Azure · Serverless · REST APIs · FastAPI · Git · Cursor · GitHub Copilot</span></div>
+    <div><b><span class="en">Languages</span><span class="es">Lenguajes</span></b><span>Python · SQL · PHP</span></div>
+    <div><b><span class="en">ML &amp; AI</span><span class="es">ML e IA</span></b><span>PyTorch · TensorFlow · YOLO · LangChain · OpenAI · Gemini · Vertex AI · Azure AI Foundry</span></div>
+    <div><b><span class="en">Data</span><span class="es">Datos</span></b><span>Pandas · NumPy · BigQuery · Spark · Cloudera · ETL</span></div>
+    <div><b><span class="en">Cloud &amp; tools</span><span class="es">Cloud y herramientas</span></b><span>GCP · Azure · Serverless · REST APIs · FastAPI · Git · Cursor · GitHub Copilot</span></div>
   </div>
 
   <h3 class="sub-h"><span class="en">Education</span><span class="es">Formación</span></h3>
   <div class="edu">
-    <div class="ed"><b><span class="en">MSc in Artificial Intelligence (Deep Learning)</span><span class="es">Máster en Inteligencia Artificial (Deep Learning)</span></b><span>IMF Business School · UCAV · 2025–2026</span></div>
-    <div class="ed"><b><span class="en">BSc in Computer Engineering (Software Engineering)</span><span class="es">Grado en Ingeniería Informática (Ingeniería del Software)</span></b><span>UCAM, Universidad Católica de Murcia · 2019–2025</span></div>
+    <div class="ed"><b><span class="en">MSc in Artificial Intelligence (Deep Learning)</span><span class="es">Máster en Inteligencia Artificial (Deep Learning)</span></b><span>IMF Business School · UCAV · <span style="white-space:nowrap">2025–2026</span></span></div>
+    <div class="ed"><b><span class="en">BSc in Computer Engineering (Software Engineering)</span><span class="es">Grado en Ingeniería Informática (Ingeniería del Software)</span></b><span>UCAM, Universidad Católica de Murcia · <span style="white-space:nowrap">2019–2025</span></span></div>
   </div>
 </div></section>
 
